@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read FAQ</title>
+    <link rel="stylesheet" href="FAQ_design.css">
+</head>
+<body>
+    <!-- Back Button -->
+    <button class="back-btn" onclick="history.back()">← Back</button>
+
+    <div class="container">
+        <!-- Left Section (FAQ List) -->
+        <div class="faq-section">
+            <h1 class="title">Frequently Asked Questions</h1>
+
+            <div class="faq-item">
+                <button class="faq-question">How does the adoption process work? ➜</button>
+                <div class="faq-answer">You fill out a form, meet the pet, and complete adoption papers.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">What are the requirements to adopt? ➜</button>
+                <div class="faq-answer">Valid ID, stable living environment, and adoption screening.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Is there an adoption fee? ➜</button>
+                <div class="faq-answer">Yes, the fee helps cover medical and care expenses.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Are the pets vaccinated and neutered? ➜</button>
+                <div class="faq-answer">Most pets are fully vaccinated and neutered before adoption.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Can I return a pet if it doesn’t work out? ➜</button>
+                <div class="faq-answer">Yes, you may return the pet following our return policy.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Why should I adopt instead of buying? ➜</button>
+                <div class="faq-answer">Adoption saves lives and gives animals a second chance.</div>
+            </div>
+
+        </div>
+
+        <!-- Right Section (Image) -->
+        <div class="image-section">
+            <img src="your-image.png" alt="FAQ Image">
+        </div>
+
+        <!-- POPUP -->
+        <div id="popup-overlay" class="popup-overlay" onclick="closePopup()"></div>
+        <div id="popup-box" class="popup-box">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <p id="popup-text"></p>
+        </div>
+
+
+    <script src="FAQ_script.js"></script>
+</body>
+</html>
